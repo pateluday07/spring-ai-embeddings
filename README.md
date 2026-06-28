@@ -61,7 +61,7 @@ Only the first 10 vector values are returned so the response is easy to read.
 ## Compare Similar Text
 
 ```bash
-curl -X POST http://localhost:8080/api/embeddings/similarity \
+curl -X POST http://localhost:8080/api/ai/embeddings/similarity \
   -H "Content-Type: application/json" \
   -d '{"text1":"I love Java","text2":"Java is my favorite programming language"}'
 ```
@@ -81,7 +81,7 @@ Expected result: high similarity because both sentences are about liking Java.
 ## Compare Unrelated Text
 
 ```bash
-curl -X POST http://localhost:8080/api/embeddings/similarity \
+curl -X POST http://localhost:8080/api/ai/embeddings/similarity \
   -H "Content-Type: application/json" \
   -d '{"text1":"I love Java","text2":"Ferrari makes sports cars"}'
 ```
@@ -99,3 +99,9 @@ Sample output:
 Expected result: low similarity because the sentences are about different topics.
 
 Actual vector values and similarity scores can vary as Google updates model serving behavior.
+
+## Links
+
+[![YouTube](https://img.shields.io/badge/YouTube-ByteAndBeyondWithUday-red?logo=youtube&logoColor=white&style=flat-square)](https://www.youtube.com/@ByteAndBeyondWithUday)
+[![Postman](https://img.shields.io/badge/Postman-Collection-orange?logo=postman&style=flat-square)](https://www.postman.com/planetary-water-884580/workspace/uday-s-public-workspace/folder/1581944-765f7612-e18e-44a6-99bf-567ac63d1fc5?action=share&source=copy-link&creator=1581944)
+
