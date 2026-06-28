@@ -8,7 +8,7 @@ This Spring Boot 3.5.x application teaches the basics of text embeddings and sem
 - Spring Boot 3.5.x
 - Spring AI 1.1.5
 - Maven
-- Google Gemini text embedding model: `text-embedding-004`
+- Google Gemini text embedding model: `gemini-embedding-2`
 
 ## How It Works
 
