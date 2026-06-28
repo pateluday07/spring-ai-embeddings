@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: spring-ai-gemini-embeddings
+  ai:
+    # This app teaches embeddings, so the requested chat starter is present but chat auto-configuration is off.
+    model:
+      chat: none
+      embedding:
+        text: google-genai
+    google:
+      genai:
+        embedding:
+          # The API key is read from the GOOGLE_GENAI_API_KEY environment variable.
+          api-key: ${GOOGLE_GENAI_API_KEY:add-your-api-key-here} # https://aistudio.google.com/apikey
+          text:
+            options:
+              # Gemini's text embedding model returns dense vectors that represent semantic meaning.
+              model: gemini-embedding-2
+              # SEMANTIC_SIMILARITY asks the provider to optimize vectors for comparing meaning.
+              task-type: SEMANTIC_SIMILARITY
+
+server:
+  port: 8080
